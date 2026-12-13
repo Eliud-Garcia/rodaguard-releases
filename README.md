@@ -13,3 +13,7 @@ Abre la última versión, descarga el archivo `.apk` de la sección **Assets** y
 | ![Lista de vehículos registrados](capturas/vehiculos.png) | ![Pantalla de reportes de hurto](capturas/reportes.png) | ![Pantalla de servicios de los vehículos](capturas/servicios.png) |
 
 Las capturas muestran la app con datos de ejemplo.
+
+## Antes de registrar un vehículo
+
+![Tres pasos antes del registro: confirmar la propiedad, revisar los datos y elegir una foto actual del vehículo.](capturas/onboarding-registro.png)

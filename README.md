@@ -17,3 +17,9 @@ Las capturas muestran la app con datos de ejemplo.
 ## Antes de registrar un vehículo
 
 ![Tres pasos antes del registro: confirmar la propiedad, revisar los datos y elegir una foto actual del vehículo.](capturas/onboarding-registro.png)
+
+## Aportes de la comunidad
+
+En cada reporte, la comunidad puede compartir pistas sobre el vehículo. El propietario puede responder y calificar los aportes que le ayudaron.
+
+<img src="capturas/aportes-reporte.png" width="390" alt="Detalle de un reporte de hurto con un avistamiento de la comunidad y la respuesta del propietario.">
